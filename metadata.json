@@ -1,0 +1,6 @@
+{
+  "name": "ChronoLux",
+  "description": "ChronoLux - Premium Luxury Watch E-commerce Experience with Smart AI Recommendations and Developer PHP/MySQL Codebase Export Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
